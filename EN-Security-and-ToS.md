@@ -31,6 +31,7 @@
 
 - **Name:** Cristian Salvo Leonardi
 - **Website:** [https://www.crisle.it](https://www.crisle.it)
+- **Development:** Developed using Artificial Intelligence (AI) systems
 - **License:** Apache License 2.0 (`LICENSE` / `NOTICE` in the repository — applies solely to `agya`'s files; Google Antigravity CLI remains subject to Google's Terms of Service)
 
 ---

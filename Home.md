@@ -1,6 +1,6 @@
 # Antigravity CLI Accounts (`agya`) — Wiki
 
-Welcome to the official multilingual Wiki for **Antigravity CLI Accounts (`agya`)**, developed by **Cristian Salvo Leonardi** ([www.crisle.it](https://www.crisle.it)).
+Welcome to the official multilingual Wiki for **Antigravity CLI Accounts (`agya`)**, developed by **Cristian Salvo Leonardi** ([www.crisle.it](https://www.crisle.it)) using Artificial Intelligence (AI) systems / sviluppato mediante l'uso di sistemi di Intelligenza Artificiale (IA).
 
 > **Purpose / Scopo:** `agya` is **not** intended to bypass usage limits; it is designed to use the **right Google account for each project** (e.g., corporate account for company development, personal account for personal projects). / `agya` **non** è pensato per eludere i limiti d'uso, ma per usare **l'account corretto per ogni progetto** (es. account aziendale per sviluppi aziendali, account personale per progetti personali).
 

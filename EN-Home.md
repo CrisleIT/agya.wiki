@@ -4,6 +4,8 @@
 
 **Antigravity CLI Accounts (`agya`)** lets you manage multiple Google accounts cleanly on Linux for **Google Antigravity CLI (`agy`)**, while keeping your local conversations unified across all profiles.
 
+> **Development Note:** This project was developed by Cristian Salvo Leonardi using Artificial Intelligence (AI) systems.
+
 ---
 
 ## Why `agya` exists

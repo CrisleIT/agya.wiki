@@ -1,1 +1,1 @@
-**Antigravity CLI Accounts (`agya`)** — Developed by Cristian Salvo Leonardi ([www.crisle.it](https://www.crisle.it)) · Unofficial Linux utility · Manual switching only (no auto-rotation).
+**Antigravity CLI Accounts (`agya`)** — Developed by Cristian Salvo Leonardi ([www.crisle.it](https://www.crisle.it)) using AI systems (sviluppato con sistemi di IA) · Apache-2.0 · Unofficial Linux utility · Manual switching only (no auto-rotation).
